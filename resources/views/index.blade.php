@@ -22,7 +22,7 @@ description: Home
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="{{ asset('packages/microweber-css-framework-bootstrap/css/mw-framework.css') }}" type="text/css">
     <link rel="stylesheet" href="{{ template_asset('design-styles/design-vars.css') }}">
-    <link rel="stylesheet" href="{{ template_asset('css/selfwork.css') }}?v=1">
+    <link rel="stylesheet" href="{{ template_asset('css/selfwork.css') }}?v=2">
     <link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mw-icons-mind/line/style.css">
     <link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mdi/css/materialdesignicons.min.css">
 </head>
@@ -31,7 +31,7 @@ description: Home
     <header class="selfwork-header px-0" id="mw-header-background">
         <div class="container-fluid px-md-5 justify-content-center">
             <div class="row col-12 d-flex justify-content-center align-items-center">
-                <module type="logo" id="header-logo" class="me-auto col-auto col-xl-4 mw-big-header-logo w-auto align-self-center my-md-0 my-1 px-0 module module-logo"/>
+                <a href="{{ site_url() }}" class="me-auto col-auto col-xl-4 w-auto align-self-center my-md-0 my-1 px-0 selfwork-wordmark" style="font-family:Jost,sans-serif;font-weight:700;font-size:26px;color:#22272e;text-decoration:none;letter-spacing:-.01em">Selfwork<span style="color:#f4a261">.</span></a>
                 <div class="menu-header-skin-1 col-auto d-flex align-items-center justify-content-end">
                     <div class="mw-vhmbgr--navigation">
                         <module type="menu" name="header_menu" id="header_menu" template="navbar"/>
@@ -153,9 +153,9 @@ description: Home
             <div class="row text-md-start text-center">
                 <div class="col-lg-5 col text-md-start">
                     <div class="edit" field="selfwork-footer-about" rel="global">
-                        <p class="fw-bold">Website Builder and CMS</p>
+                        <p class="fw-bold">Selfwork</p>
                         <br>
-                        <small>Microweber is a website builder and content management system of new generation.</small>
+                        <small>The simple operating system for independent professionals &mdash; clients, invoices and time in one calm place.</small>
                     </div>
                     <module type="menu" class="footer-19-menu d-flex justify-content-lg-start justify-content-center ps-0 mt-3" template="simple" name="footer_menu"/>
                 </div>
@@ -188,7 +188,7 @@ description: Home
                         <small>© All Rights Reserved.</small>
                     </div>
                     <div class="col-sm-6 mb-0 text-md-end text-center">
-                        <small>{{ powered_by_link() }}</small>
+                        <small>{!! powered_by_link() !!}</small>
                     </div>
                 </div>
             </div>

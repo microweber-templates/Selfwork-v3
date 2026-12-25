@@ -189,3 +189,38 @@ body.Selfwork #to-top i {
         font-size: 40px;
     }
 }
+
+/* ===== Authored demo content sections ================================== */
+body.Selfwork .sw-sec { padding: 84px 0; }
+body.Selfwork .sw-sec.alt { background: #faf6f2; }
+body.Selfwork .sw-head { max-width: 680px; margin: 0 auto 48px; text-align: center; }
+body.Selfwork .sw-kicker { text-transform: uppercase; letter-spacing: .14em; font-size: 13px; font-weight: 600; color: #f4a261; }
+body.Selfwork .sw-head h2 { font-family: Jost, sans-serif; font-weight: 600; font-size: clamp(28px,4vw,40px); color: #22272e; margin: 10px 0 14px; }
+body.Selfwork .sw-head p { color: #6b7280; font-size: 17px; margin: 0; }
+body.Selfwork .sw-card { background: #fff; border: 1px solid #efe6dd; border-radius: 16px; padding: 34px 28px; height: 100%; text-align: center; }
+body.Selfwork .sw-card i { color: #f4a261; font-size: 42px; display: block; margin-bottom: 16px; }
+body.Selfwork .sw-card h3 { font-family: Jost, sans-serif; font-weight: 600; font-size: 20px; color: #22272e; margin: 0 0 10px; }
+body.Selfwork .sw-card p { color: #6b7280; margin: 0; }
+body.Selfwork .sw-show-img { border-radius: 16px; width: 100%; height: 100%; min-height: 380px; object-fit: cover; }
+body.Selfwork .sw-show h2 { font-family: Jost, sans-serif; font-weight: 600; font-size: clamp(26px,3.6vw,38px); color: #22272e; margin: 10px 0 18px; }
+body.Selfwork .sw-show ul { list-style: none; padding: 0; margin: 0 0 24px; }
+body.Selfwork .sw-show li { position: relative; padding-left: 32px; margin-bottom: 14px; color: #4b5563; font-size: 16px; }
+body.Selfwork .sw-show li i { position: absolute; left: 0; top: 2px; color: #f4a261; font-size: 20px; }
+body.Selfwork .sw-band { background: #f4a261; color: #fff; padding: 60px 0; text-align: center; }
+body.Selfwork .sw-band .sw-stat h3 { font-family: Jost, sans-serif; font-weight: 700; font-size: clamp(34px,5vw,52px); margin: 0; }
+body.Selfwork .sw-band .sw-stat p { margin: 4px 0 0; opacity: .95; font-size: 16px; }
+body.Selfwork .sw-quote { background: #fff; border: 1px solid #efe6dd; border-radius: 16px; padding: 30px; height: 100%; }
+body.Selfwork .sw-quote p { color: #374151; font-size: 16px; line-height: 1.7; margin: 0 0 18px; }
+body.Selfwork .sw-quote .sw-who { display: flex; align-items: center; gap: 14px; }
+body.Selfwork .sw-quote .sw-who img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; }
+body.Selfwork .sw-quote .sw-who strong { display: block; color: #22272e; font-family: Jost, sans-serif; }
+body.Selfwork .sw-quote .sw-who small { color: #9ca3af; }
+body.Selfwork .sw-cta { text-align: center; padding: 84px 0; }
+body.Selfwork .sw-cta h2 { font-family: Jost, sans-serif; font-weight: 600; font-size: clamp(28px,4vw,40px); color: #22272e; margin: 0 0 14px; }
+body.Selfwork .sw-cta p { color: #6b7280; font-size: 17px; margin: 0 0 26px; }
+@media (max-width: 767px){ body.Selfwork .sw-sec{padding:52px 0} body.Selfwork .sw-show-img{min-height:260px;margin-bottom:22px} }
+/* avatar override — template forces content img width:100% */
+body.Selfwork .sw-quote .sw-who img { width: 52px !important; height: 52px !important; flex: 0 0 52px; border-radius: 50%; object-fit: cover; }
+body.Selfwork .sw-quote .sw-who { align-items: center; }
+body.Selfwork .sw-quote .sw-who strong { margin-right: 6px; }
+body.Selfwork .sw-card { box-shadow: 0 6px 24px rgba(34,39,46,.05); }
