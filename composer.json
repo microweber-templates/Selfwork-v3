@@ -1,0 +1,24 @@
+{
+    "name": "microweber-templates/selfwork",
+    "description": "Selfwork — a standalone Base-child template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "selfwork",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://selfwork.sites.microweber.page/",
+        "target-dir": "Selfwork"
+    },
+    "license": "MIT"
+}
