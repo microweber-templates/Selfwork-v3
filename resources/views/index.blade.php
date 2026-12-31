@@ -48,9 +48,9 @@ description: Home
             <div class="container py-4">
                 <div class="row text-center">
                     <div class="col-12 col-lg-8 mx-auto">
-                        <h1 class="header-section-title mb-7">Describe your company</h1>
-                        <p class="header-section-p mb-7">Describe your company and services with few words and explain why you are the best choice.</p>
-                        <module type="btn" button_style="btn-primary" button_size="btn-lg px-5" text="Call to action"/>
+                        <h1 class="header-section-title mb-7">Run your freelance business in one calm place</h1>
+                        <p class="header-section-p mb-7">Clients, projects, invoices and time tracking together, so you spend less time on admin and more on the work you love.</p>
+                        <module type="btn" button_style="btn-primary" button_size="btn-lg px-5" text="Start free"/>
                     </div>
                 </div>
             </div>
@@ -60,28 +60,28 @@ description: Home
             <div class="container">
                 <div class="row text-center">
                     <div class="col-12 col-lg-8 mx-auto">
-                        <h4>The Feature Title</h4>
+                        <h4>Everything an independent professional needs</h4>
                     </div>
                 </div>
                 <div class="row text-center mt-7">
                     <div class="mx-auto col-md-6 col-lg-4 col-12 mb-5 text-center">
                         <i class="features-skin-2-icons mb-2 mw-micon-Add-User"></i>
                         <div class="text-center mt-6">
-                            <p>To get started in learning how to observe the stars much better, there are some basic things.</p>
+                            <p>Keep every client, contact and conversation in one tidy place, so nothing slips through the cracks.</p>
                         </div>
                         <module class="mt-md-4 mt-3" type="btn" button_style="btn-outline-primary" button_size="btn-md" text="Learn More"/>
                     </div>
                     <div class="mx-auto col-md-6 col-lg-4 col-12 mb-5 text-center">
                         <i class="features-skin-2-icons mb-2 mw-micon-Add-UserStar"></i>
                         <div class="text-center mt-6">
-                            <p>To get started in learning how to observe the stars much better, there are some basic things.</p>
+                            <p>Send professional invoices in seconds and get paid faster with automatic reminders for late payments.</p>
                         </div>
                         <module class="mt-md-4 mt-3" type="btn" button_style="btn-outline-primary" button_size="btn-md" text="Learn More"/>
                     </div>
                     <div class="mx-auto col-md-6 col-lg-4 col-12 mb-5 text-center">
                         <i class="features-skin-2-icons mb-2 mw-micon-Administrator"></i>
                         <div class="text-center mt-6">
-                            <p>To get started in learning how to observe the stars much better, there are some basic things.</p>
+                            <p>Track time on every project with one click and see exactly where your billable hours go each week.</p>
                         </div>
                         <module class="mt-md-4 mt-3" type="btn" button_style="btn-outline-primary" button_size="btn-md" text="Learn More"/>
                     </div>
@@ -93,10 +93,10 @@ description: Home
             <div class="container">
                 <div class="row text-center">
                     <div class="col-12 col-lg-10 mx-auto">
-                        <h1>Share your story <br> with a video</h1>
+                        <h1>See Selfwork <br> in action</h1>
                         <p>
-                            Authenticity is key. <br> Share your journey, your passion, and the real reason behind your venture. <br>
-                            People connect with genuine stories.
+                            Take a two-minute tour. <br> Watch how freelancers send an invoice, log their time and follow a project from start to finish. <br>
+                            Simple tools that stay out of your way.
                         </p>
                         <module type="video" template="default" height="500"/>
                     </div>
@@ -117,10 +117,10 @@ description: Home
                         <div class="mb-4 icon-size-64px">
                             <i class="mw-micon-Anchor mb-4 icon-size-64px"></i>
                         </div>
-                        <h3>Your Story Should Evolve Over Time</h3>
-                        <p class="mb-3">Update your audience on new developments and how
+                        <h3>Your Business Grows, Your Workflow Keeps Up</h3>
+                        <p class="mb-3">From your first client to a full roster, Selfwork scales with you
                             <br>
-                            you're overcoming challenges.
+                            without adding complexity.
                         </p>
                     </div>
                 </div>
@@ -137,8 +137,8 @@ description: Home
             <div class="container">
                 <div class="row text-center">
                     <div class="col-12 col-lg-8 mx-auto">
-                        <h5>Pictures In The Sky</h5>
-                        <p>The $79 iWork '08 appears to be a good deal for anyone needing an affordable office suite for the Mac. Apple has finally added a spreadsheet application. At first glance, Numbers is an elegant no-brainer for anyone migrating from Microsoft Excel.</p>
+                        <h5>Loved by independent professionals</h5>
+                        <p>Designers, developers, writers and consultants use Selfwork to replace scattered spreadsheets and sticky notes. Here is what they say about working with one calm, simple tool.</p>
                         <br><br>
                     </div>
                 </div>
